@@ -252,7 +252,7 @@ const SITE = {
     },
     hero: {
       kicker: "Oslo, Norge",
-      lead: "Jeg jobber med økonomi og drift i Stiftelsen Gi Effektivt, og fullfører en master i analytisk finans ved Handelshøyskolen ved Universitetet i Agder.",
+      lead: "Jeg er økonomi- og administrasjonsansvarlig i Stiftelsen Gi Effektivt og regnskapsansvarlig i Drøbak Montessori Stiftelse. Jeg er siviløkonom med master i analytisk finans fra Handelshøyskolen ved Universitetet i Agder.",
       facts: [
         ["Nå", "Stiftelsen Gi Effektivt"],
         ["Utdanning", "Siviløkonom, UiA"],
@@ -263,7 +263,7 @@ const SITE = {
       title: "Om meg",
       paragraphs: [
         "Jeg har bakgrunn i både økonomi og global utvikling, og er opptatt av hvordan penger til gode formål kan gjøre mest mulig nytte.",
-        "I Gi Effektivt jobber jeg med løpende regnskap, lønn og rapportering, og med tildelingene av innsamlede midler til de anbefalte organisasjonene. Før det var jeg regnskapsrådgiver i Aider.",
+        "I Gi Effektivt har jeg ansvaret for økonomi og administrasjon: regnskap, lønn, rapportering og tildelingene av innsamlede midler til de anbefalte organisasjonene. I Drøbak Montessori Stiftelse har jeg ansvaret for regnskapet i stiftelsen og de tre skoleselskapene. Før det var jeg regnskapsrådgiver i Aider.",
         "Jeg er fra Drøbak og bor i Oslo.",
       ],
     },
@@ -271,7 +271,17 @@ const SITE = {
       title: "Erfaring",
       items: [
         {
-          period: "Juni 2026 – nå",
+          period: "Januar 2027 – nå",
+          org: "Stiftelsen Gi Effektivt",
+          place: "Oslo",
+          role: "Økonomi- og administrasjonsansvarlig",
+          points: [
+            "Ansvar for økonomi og administrasjon, med regnskap, lønn og rapportering.",
+            "Tildelinger av innsamlede midler til de anbefalte organisasjonene.",
+          ],
+        },
+        {
+          period: "Juni 2026 – desember 2026",
           org: "Stiftelsen Gi Effektivt",
           place: "Oslo",
           role: "Økonomi- og driftsmedarbeider",
@@ -281,7 +291,14 @@ const SITE = {
           ],
         },
         {
-          period: "August 2024 – nå",
+          period: "Desember 2026 – nå",
+          org: "Drøbak Montessori Stiftelse",
+          place: "Drøbak",
+          role: "Regnskapsansvarlig",
+          points: ["Ansvar for regnskapet i stiftelsen og de tre skoleselskapene: barnehage, barneskole og ungdomsskole."],
+        },
+        {
+          period: "August 2024 – november 2026",
           org: "Drøbak Montessori Stiftelse",
           place: "Drøbak",
           role: "Regnskapsmedarbeider (deltid)",
@@ -417,13 +434,13 @@ const SITE = {
       heading: "Korrelasjoner mellom nordiske prisområder og prisingen av EPAD-kontrakter",
       paragraphs: [
         "Strømprisen i Norden varierer mellom prisområdene. En kraftprodusent eller storforbruker som vil sikre prisen sin, må derfor håndtere både den felles systemprisen og avviket i sitt eget område. EPAD-kontrakter er verktøyet for det siste.",
-        "Oppgaven undersøker hvordan prisområdene beveger seg sammen over tid, og hva det betyr for sikringsstrategier med systemfutures og EPAD-kontrakter. Den skrives i samarbeid med Å Energi og leveres i desember 2026.",
+        "Oppgaven undersøker hvordan prisområdene beveger seg sammen over tid, og hva det betyr for sikringsstrategier med systemfutures og EPAD-kontrakter. Den er skrevet i samarbeid med Å Energi og ble levert i desember 2026.",
       ],
       facts: [
         ["Grad", "Siviløkonom, master i analytisk finans"],
         ["Sted", "Handelshøyskolen ved UiA"],
         ["Samarbeid", "Å Energi"],
-        ["Innlevering", "Desember 2026"],
+        ["Levert", "Desember 2026"],
       ],
     },
     interests: {
@@ -587,10 +604,10 @@ const SITE = {
       title: "Hva jeg gjør nå",
       lead: "Hva jeg jobber med og er opptatt av akkurat nå.",
       updated: "Sist oppdatert",
-      updatedDate: "16. november 2026",
+      updatedDate: "19. desember 2026",
       items: [
-        { icon: "work", title: "Jobb", text: "Jobber med økonomi og drift i Stiftelsen Gi Effektivt: regnskap, lønn, rapportering og tildelinger til de anbefalte organisasjonene." },
-        { icon: "school", title: "Masteroppgaven", text: "Fullfører masteroppgaven om korrelasjoner mellom nordiske prisområder og prisingen av EPAD-kontrakter. Den leveres 1. desember." },
+        { icon: "work", title: "Jobb", text: "Blir økonomi- og administrasjonsansvarlig i Stiftelsen Gi Effektivt i januar, og er regnskapsansvarlig i Drøbak Montessori Stiftelse fra desember." },
+        { icon: "school", title: "Masteroppgaven", text: "Masteroppgaven om korrelasjoner mellom nordiske prisområder og prisingen av EPAD-kontrakter er levert, og studiene er ferdige." },
         { icon: "home", title: "Bosted", text: "Bor i Oslo, etter flere år i Kristiansand." },
         { icon: "run", title: "Trening", text: "Løper jevnlig og liker det godt." },
         { icon: "eye", title: "Følger med på", text: "GiveWell, Our World in Data og EA Forum." },
@@ -837,7 +854,7 @@ const SITE = {
     },
     hero: {
       kicker: "Oslo, Norway",
-      lead: "I work in finance and operations at Gi Effektivt, Norway's effective giving foundation, and I am completing an MSc in analytical finance at the University of Agder.",
+      lead: "I am Head of Finance and Administration at Gi Effektivt, Norway's effective giving foundation, and Head of Accounting at the Drøbak Montessori Foundation. I hold an MSc in analytical finance from the University of Agder.",
       facts: [
         ["Now", "Gi Effektivt"],
         ["Education", "MSc, University of Agder"],
@@ -848,7 +865,7 @@ const SITE = {
       title: "About",
       paragraphs: [
         "My background is in both business and global development, and I care about how money given to good causes can do the most good.",
-        "At Gi Effektivt I work on bookkeeping, payroll and reporting, and on disbursing donated funds to the recommended organisations. Before that I was an accounting advisor at Aider.",
+        "At Gi Effektivt I am responsible for finance and administration: bookkeeping, payroll, reporting and disbursing donated funds to the recommended organisations. At the Drøbak Montessori Foundation I am responsible for the accounts of the foundation and its three schools. Before that I was an accounting advisor at Aider.",
         "I grew up in Drøbak and live in Oslo.",
       ],
     },
@@ -856,7 +873,17 @@ const SITE = {
       title: "Experience",
       items: [
         {
-          period: "June 2026 – present",
+          period: "January 2027 – present",
+          org: "Stiftelsen Gi Effektivt",
+          place: "Oslo",
+          role: "Head of Finance and Administration",
+          points: [
+            "Responsible for finance and administration, including bookkeeping, payroll and reporting.",
+            "Disbursing donated funds to recommended organisations.",
+          ],
+        },
+        {
+          period: "June 2026 – December 2026",
           org: "Stiftelsen Gi Effektivt",
           place: "Oslo",
           role: "Finance and Operations Officer",
@@ -866,7 +893,14 @@ const SITE = {
           ],
         },
         {
-          period: "August 2024 – present",
+          period: "December 2026 – present",
+          org: "Drøbak Montessori Foundation",
+          place: "Drøbak",
+          role: "Head of Accounting",
+          points: ["Responsible for the accounts of the foundation and its three school companies: kindergarten, primary school and lower secondary school."],
+        },
+        {
+          period: "August 2024 – November 2026",
           org: "Drøbak Montessori Foundation",
           place: "Drøbak",
           role: "Accounting Assistant (part-time)",
@@ -1002,13 +1036,13 @@ const SITE = {
       heading: "Correlations between Nordic price areas and the pricing of EPAD contracts",
       paragraphs: [
         "Electricity prices in the Nordics differ between price areas. A producer or large consumer who wants to hedge therefore has to manage both the common system price and the deviation in their own area. EPAD contracts are the instrument for the latter.",
-        "The thesis examines how the price areas move together over time, and what that means for hedging strategies with system futures and EPAD contracts. It is written in collaboration with Å Energi and will be submitted in December 2026.",
+        "The thesis examines how the price areas move together over time, and what that means for hedging strategies with system futures and EPAD contracts. It was written in collaboration with Å Energi and submitted in December 2026.",
       ],
       facts: [
         ["Degree", "MSc, Analytical Finance"],
         ["Institution", "University of Agder"],
         ["Partner", "Å Energi"],
-        ["Submission", "December 2026"],
+        ["Submitted", "December 2026"],
       ],
     },
     interests: {
@@ -1170,10 +1204,10 @@ const SITE = {
       title: "What I'm doing now",
       lead: "What I am working on and thinking about right now.",
       updated: "Last updated",
-      updatedDate: "16 November 2026",
+      updatedDate: "19 December 2026",
       items: [
-        { icon: "work", title: "Work", text: "Working in finance and operations at Gi Effektivt: bookkeeping, payroll, reporting and disbursements to the recommended organisations." },
-        { icon: "school", title: "Master's thesis", text: "Finishing my thesis on correlations between Nordic price areas and the pricing of EPAD contracts. It is due on 1 December." },
+        { icon: "work", title: "Work", text: "Becoming Head of Finance and Administration at Gi Effektivt in January, and Head of Accounting at the Drøbak Montessori Foundation since December." },
+        { icon: "school", title: "Master's thesis", text: "My thesis on correlations between Nordic price areas and the pricing of EPAD contracts is submitted, and my studies are done." },
         { icon: "home", title: "Home", text: "Living in Oslo, after several years in Kristiansand." },
         { icon: "run", title: "Training", text: "Running regularly and enjoying it." },
         { icon: "eye", title: "Following", text: "GiveWell, Our World in Data and the EA Forum." },
